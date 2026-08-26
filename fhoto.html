@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Sederhana</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #fffafa;
+            margin: 20px;
+        }
+
+        header {
+            background-color: rgb(181, 140, 140);
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: rgb(131, 126, 93);
+            padding: 15px;
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 20px;
+            text-decoration: none;
+            color: black;
+            cursor: pointer;
+        }
+
+        h2 {
+            margin-top: 25px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .foto {
+            background-color: white;
+            padding: 10px;
+            width: 200px;
+        }
+
+        .foto img {
+            width: 200px;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .foto p {
+            text-align: center;
+        }
+
+        .video {
+            background-color: rgb(191, 68, 163);
+            padding: 10px;
+            width: 300px;
+        }
+
+        .video video {
+            width: 300px;
+        }
+
+        #videoGaleri {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>galery mobil</h1>
+        
+    </header>
+
+    <nav>
+        <a onclick="tampilFoto()">Foto</a>
+        <a onclick="tampilVideo()">Video</a>
+    </nav>
+
+    <!-- GALERI FOTO -->
+    <div id="fotoGaleri">
+
+        <h2>Galeri Foto</h2>
+
+        <div class="gallery">
+
+            <div class="foto">
+                <img src="bmw.jpeg" alt="Foto 1">
+                <p>bmw.jpeg</p>
+            </div>
+
+            <div class="foto">
+                <img src="civic.jpeg" alt="Foto 2">
+                <p>civic</p>
+            </div>
+
+            <div class="foto">
+                <img src="revoelto.jpeg" alt="Foto 3">
+                <p>revuelto</p>
+            </div>
+
+            <div class="foto">
+                <img src="svj.jpeg" alt="Foto 4">
+                <p>svj</p>
+            </div>
+
+            <div class="foto">
+                <img src="ferari.jpeg" alt="Foto 5">
+                <p>ferari</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- GALERI VIDEO -->
+    <div id="videoGaleri">
+
+        <h2>Galeri Video</h2>
+
+        <div class="gallery">
+
+            <div class="video">
+                <video controls>
+                    <source src="bmw.mp4" type="video/mp4">
+                </video>
+                <p>BMW</p>
+            </div>
+
+            <div class="video">
+                <video controls>
+                    <source src="civic.mp4" type="video/mp4">
+                </video>
+                <p>Civic</p>
+            </div>
+
+            <div class="video">
+                <video controls>
+                    <source src="ferari.mp4" type="video/mp4">
+                </video>
+                <p>Ferari</p>
+            </div>
+
+            <div class="video">
+                <video controls>
+                    <source src="revuelto.mp4" type="video/mp4">
+                </video>
+                <p>Revuelto</p>
+            </div>
+
+            <div class="video">
+                <video controls>
+                    <source src="svj.mp4" type="video/mp4">
+                </video>
+                <p>SVJ</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        function tampilFoto() {
+            document.getElementById("fotoGaleri").style.display = "block";
+            document.getElementById("videoGaleri").style.display = "none";
+        }
+
+        function tampilVideo() {
+            document.getElementById("fotoGaleri").style.display = "none";
+            document.getElementById("videoGaleri").style.display = "block";
+        }
+
+    </script>
+
+</body>
+
+</html>
